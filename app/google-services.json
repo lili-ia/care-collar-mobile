@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "91000635571",
+    "project_id": "carecollar-e798a",
+    "storage_bucket": "carecollar-e798a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:91000635571:android:fa162076daba49ef8eb0c6",
+        "android_client_info": {
+          "package_name": "com.example.carecollar_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_DnQf9SbGR86eInQryFkYyr0Q69HK5y8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
